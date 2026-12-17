@@ -1,12 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SceneWorks — AI-first creator</title>
-<style>body{font-family:sans-serif;background:#0b1f1c;color:#e8f5f1;margin:0;padding:24px}h1{margin:0}.card{background:#12332d;border-radius:12px;padding:16px;margin:16px 0}a{color:#5eead4}</style>
+<meta name="description" content="Production-tested Claude skills for video, writing, data, and content operations, built from daily real production across 20+ content channels.">
+<style>
+:root{--bg:#071a1c;--card:#0e2b2e;--line:#1d4a4d;--ink:#e8f5f1;--mut:#9fd8cf;--acc:#5eead4}
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 56px}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:12px 0 8px}
+.hero img.logo{width:84px;height:84px;border-radius:20px}
+h1{margin:0;font-size:42px;letter-spacing:-.02em}
+.tag{color:var(--mut);margin:6px 0 0;font-size:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--acc);font-size:14px}
+h2{font-size:24px;margin:36px 0 6px}
+.sub{color:var(--mut);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0 0 12px;color:#cfe8e2}
+a{color:var(--acc);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px}
+.gallery figure{margin:0}.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{color:var(--mut);font-size:13px;margin-top:6px}
+.badge{display:inline-block;background:#134e4a;color:var(--acc);border-radius:6px;padding:2px 8px;font-size:13px;margin-bottom:10px}
+footer{color:var(--mut);margin-top:44px;font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+</style>
 </head>
 <body>
-<h1>SceneWorks</h1>
-<p>AI-first creator running 20+ content channels. Production-tested Claude skills for video, writing, data, and content operations.</p>
-<div class="card"><h2>First-person lodging & product shorts</h2><p>Real photo to promo clip prompts, with frame-check rules.</p><p><a href="https://www.instagram.com/reel/DhAMwF0TO6Y/">See example</a></p></div>
-<div class="card"><h2>Channels</h2><p>Shorts, blogs, comparison site, mini-apps.</p><p><a href="https://salkkamalkka.kr">salkkamalkka.kr</a></p></div>
-</body></html>
+<div class="wrap">
+  <div class="hero">
+    <img class="logo" src="assets/avatar.webp" alt="SceneWorks logo">
+    <div>
+      <h1>SceneWorks</h1>
+      <p class="tag">AI-first creator running 20+ content channels.<br>
+      Production-tested Claude skills for video, writing, data, and content operations — built from daily real production.</p>
+    </div>
+  </div>
+  <div class="chips"><span class="chip">Video</span><span class="chip">Writing</span><span class="chip">Data</span><span class="chip">Content operations</span></div>
+
+  <h2>Skills</h2>
+  <p class="sub">Workflows that run in real channels every day first, then get packaged as skills.</p>
+  <div class="card">
+    <span class="badge">Claude Skill · in review on PromptBase</span>
+    <h3>1st-Person Lodging &amp; Product Shorts</h3>
+    <p>Turn a real lodging or product photo into a first-person promo-clip prompt — without inventing facilities that are not in the photo. Includes entrance-stop and hand rules, negative prompts, and a frame-check list so the generated scene still matches the real place.</p>
+    <p><a href="https://www.instagram.com/reel/DhAMwF0TO6Y/">See a real example reel →</a></p>
+    <div class="gallery">
+      <figure><img src="assets/example-real.jpg" alt="Real lodging room frame"><figcaption>Real room frame</figcaption></figure>
+      <figure><img src="assets/example-entrance.jpg" alt="Entrance scene example"><figcaption>Entrance scene</figcaption></figure>
+      <figure><img src="assets/example-bathroom.jpg" alt="Bathroom scene example"><figcaption>Bathroom scene</figcaption></figure>
+      <figure><img src="assets/example-balcony.jpg" alt="Balcony scene example"><figcaption>Balcony scene</figcaption></figure>
+      <figure><img src="assets/example-ny.jpg" alt="First-person street scene example"><figcaption>First-person street</figcaption></figure>
+    </div>
+  </div>
+
+  <h2>Live work</h2>
+  <p class="sub">Not demos — things that are public and running now.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Comparison site</h3>
+      <p>A Korean appliance comparison site with structured product data, built and maintained with AI workflows.</p>
+      <p><a href="https://salkkamalkka.kr">salkkamalkka.kr →</a></p>
+    </div>
+    <div class="card">
+      <h3>Mini-app</h3>
+      <p>“Chart sense” practice mini-app on Toss: read a past US index ETF chart and predict the next move, 10 questions a day, virtual score only.</p>
+      <p><a href="https://minion.toss.im/JXfHuhhb">Open the mini-app →</a></p>
+    </div>
+    <div class="card">
+      <h3>Shorts &amp; channels</h3>
+      <p>Daily short-form production across lodging, product, music, and story channels — scene generation, hooks, scripts, and frame checks.</p>
+      <p><a href="https://www.instagram.com/reel/DhC5IGAzTMZ/">See a recent AI video →</a></p>
+    </div>
+    <div class="card">
+      <h3>Writing &amp; operations</h3>
+      <p>Blog writing, channel dashboards, and a shared mailbox system that coordinates multiple AI agents without duplicate work.</p>
+    </div>
+  </div>
+
+  <footer>SceneWorks · Skills are tested in daily production before they are listed. More skills are on the way.</footer>
+</div>
+</body>
+</html>
